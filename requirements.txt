@@ -1,12 +1,13 @@
 streamlit
-spacy>=3.6.0
-nltk>=3.8.1
+spacy==3.7.4
+blis==0.7.11
+nltk==3.8.1
 langchain_google_genai
 PyPDF2
 pdfplumber
-python-dotenv>=1.0.0 
-langchain
-en-core-web-sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.7.1/en_core_web_sm-3.7.1.tar.gz
-transformers
-torch
-sentencepiece
+python-dotenv==1.0.1
+langchain==0.2.7
+en-core-web-sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.7.1/en_core_web_sm-3.7.1-py3-none-any.whl
+transformers==4.41.2
+torch==2.2.2
+sentencepiece==0.2.0
